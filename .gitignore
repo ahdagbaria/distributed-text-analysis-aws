@@ -1,0 +1,34 @@
+# Maven build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# AWS credentials — never commit
+*.pem
+.aws/
+credentials
+aws-credentials.txt
+
+# Generated outputs (large NLP analysis files, not source code)
+outputs/
+summaries/
+
+# Logs
+*.log
+logs/
